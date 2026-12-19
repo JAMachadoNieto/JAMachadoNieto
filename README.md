@@ -44,7 +44,3 @@ Proyecto colaborativo desarrollado con Java y PostgreSQL para acceder a la infor
 
 - **Correo:** jamachadonieto@gmail.com
 - **GitHub:** [@JAMachadoNieto](https://github.com/JAMachadoNieto)
-
----
-
-*Siempre aprendiendo, desarrollando y mejorando.*
