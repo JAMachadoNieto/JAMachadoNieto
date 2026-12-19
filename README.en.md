@@ -1,6 +1,6 @@
 <div align="right">
 
-[🇬🇧 English](README.md) · [🇪🇸 Español](README.es.md)
+[English](README.en.md) · [🇪🇸 Español](README.md)
 
 </div>
 
