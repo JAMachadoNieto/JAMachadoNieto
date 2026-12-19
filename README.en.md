@@ -44,7 +44,3 @@ A collaborative project developed with Java and PostgreSQL to access and present
 
 - **Email:** jamachadonieto@gmail.com
 - **GitHub:** [@JAMachadoNieto](https://github.com/JAMachadoNieto)
-
----
-
-*Always learning, building, and improving.*
